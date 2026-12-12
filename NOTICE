@@ -1,0 +1,27 @@
+CP/M program files in this repository
+=====================================
+
+The files below are not covered by the MIT License in LICENSE.
+They are included, unmodified, for preservation and personal,
+non-commercial use. All rights remain with their respective owners.
+If you are a rights holder and want a file removed, please open an
+issue and it will be taken down.
+
+A0.zip
+  RunCPM master disk (drive A:), from the RunCPM project
+  (https://github.com/MockbaTheBorg/RunCPM, MIT-licensed code).
+  The disk contains CP/M programs and sources of mixed origin
+  (Digital Research and others).
+
+B/0/
+  PRO-CP/M-80 v1.1 system files extracted from the DEC Professional
+  CP/M system disk image (poscpms.td0) in Don Maslin's CP/M archive,
+  cpmarchives.classiccmp.org. CP/M is a Digital Research product;
+  PRO-CP/M-80 was distributed by Digital Equipment Corporation.
+  No redistribution license has been confirmed. The CP/M 2.2 sources
+  and manuals are available under the hobbyist license at
+  http://www.cpm.z80.de/ (see the Lineo license there).
+
+RunCPM itself is not in this repository. The setup script clones
+https://github.com/akirayan/RunCPM (a fork of MockbaTheBorg/RunCPM,
+MIT License, Copyright (c) 2017 Mockba the Borg).
